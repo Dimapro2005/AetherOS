@@ -1,0 +1,9 @@
+[package]
+name = "aether_core"
+version = "0.1.0"
+edition = "2021"
+description = "Platform-independent core logic for AetherOS"
+license = "MIT"
+
+[lib]
+crate-type = ["rlib", "cdylib"]
